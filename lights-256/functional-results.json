@@ -1,0 +1,205 @@
+[
+  {
+    "case": "patched-dlss-256-final",
+    "lights": 256,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-dlss-64-final",
+    "lights": 64,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-128-final",
+    "lights": 140,
+    "traced": 0,
+    "projectors": 128,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-16-final",
+    "lights": 24,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-17-final",
+    "lights": 29,
+    "traced": 0,
+    "projectors": 17,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-192-final",
+    "lights": 204,
+    "traced": 0,
+    "projectors": 192,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-255-final",
+    "lights": 256,
+    "traced": 0,
+    "projectors": 251,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-256-final",
+    "lights": 256,
+    "traced": 0,
+    "projectors": 251,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-64-final",
+    "lights": 76,
+    "traced": 0,
+    "projectors": 64,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-65-final",
+    "lights": 77,
+    "traced": 0,
+    "projectors": 65,
+    "failures": ""
+  },
+  {
+    "case": "patched-projectors-96-final",
+    "lights": 108,
+    "traced": 0,
+    "projectors": 96,
+    "failures": ""
+  },
+  {
+    "case": "patched-raster-128-final",
+    "lights": 128,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-raster-192-final",
+    "lights": 192,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-raster-255-final",
+    "lights": 255,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-raster-256-final",
+    "lights": 256,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-raster-64-final",
+    "lights": 64,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-raster-65-final",
+    "lights": 65,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-raster-96-final",
+    "lights": 96,
+    "traced": 0,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rr-256-final",
+    "lights": 256,
+    "traced": 256,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rr-64-final",
+    "lights": 64,
+    "traced": 64,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-128-final",
+    "lights": 128,
+    "traced": 128,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-192-final",
+    "lights": 192,
+    "traced": 192,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-255-final",
+    "lights": 255,
+    "traced": 255,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-256-final",
+    "lights": 256,
+    "traced": 256,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-256-secondary",
+    "lights": 256,
+    "traced": 256,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-64-final",
+    "lights": 64,
+    "traced": 64,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-64-secondary",
+    "lights": 64,
+    "traced": 64,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-65-final",
+    "lights": 65,
+    "traced": 65,
+    "projectors": 0,
+    "failures": ""
+  },
+  {
+    "case": "patched-rt-96-final",
+    "lights": 96,
+    "traced": 96,
+    "projectors": 0,
+    "failures": ""
+  }
+]

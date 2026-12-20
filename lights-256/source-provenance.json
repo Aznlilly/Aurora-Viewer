@@ -1,0 +1,6 @@
+{
+  "upstream_base": "d4739756645257b02409eee96435ce1c275ea320",
+  "validated_local_base": "6bb2a9d28511e06a5cb71c6fe88cd39ba2349c56",
+  "identical_functional_files": 40,
+  "human_validation": "User confirmed installed 256-light build lighting and shadows look correct on 2026-12-20"
+}
